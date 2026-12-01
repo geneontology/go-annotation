@@ -1,0 +1,37 @@
+term	file	line
+GO:0009258	interpro2go	InterPro:IPR011407 10-formyltetrahydrofolate dehydrogenase > GO:10-formyltetrahydrofolate catabolic process ; GO:0009258
+GO:0009258	unirule2go	UniRule:UR000128455 > GO:10-formyltetrahydrofolate catabolic process ; GO:0009258
+GO:0035999	interpro2go	InterPro:IPR001085 Serine hydroxymethyltransferase > GO:tetrahydrofolate interconversion ; GO:0035999
+GO:0035999	metacyc2go	MetaCyc:1CMET2-PWY > GO:tetrahydrofolate interconversion ; GO:0035999
+GO:0035999	metacyc2go	MetaCyc:PWY-2201 > GO:tetrahydrofolate interconversion ; GO:0035999
+GO:0035999	metacyc2go	MetaCyc:PWY-3841 > GO:tetrahydrofolate interconversion ; GO:0035999
+GO:0035999	hamap2go	HAMAP:MF_00051 > GO:tetrahydrofolate interconversion ; GO:0035999
+GO:0035999	hamap2go	HAMAP:MF_01543 > GO:tetrahydrofolate interconversion ; GO:0035999
+GO:0035999	hamap2go	HAMAP:MF_01576 > GO:tetrahydrofolate interconversion ; GO:0035999
+GO:0035999	unirule2go	UniRule:UR000001283 > GO:tetrahydrofolate interconversion ; GO:0035999
+GO:0035999	unirule2go	UniRule:UR000075954 > GO:tetrahydrofolate interconversion ; GO:0035999
+GO:0035999	unirule2go	UniRule:UR000079065 > GO:tetrahydrofolate interconversion ; GO:0035999
+GO:10	interpro2go	InterPro:IPR011407 10-formyltetrahydrofolate dehydrogenase > GO:10-formyltetrahydrofolate catabolic process ; GO:0009258
+GO:10	metacyc2go	MetaCyc:2.1.1.119-RXN > GO:10-hydroxydihydrosanguinarine 10-O-methyltransferase activity ; GO:0030779
+GO:10	metacyc2go	MetaCyc:2.3.1.163-RXN > GO:10-hydroxytaxane O-acetyltransferase activity ; GO:0050639
+GO:10	metacyc2go	MetaCyc:2.3.1.167-RXN > GO:10-deacetylbaccatin III 10-O-acetyltransferase activity ; GO:0050643
+GO:10	metacyc2go	MetaCyc:3.1.3.76-RXN > GO:10-hydroxy-9-(phosphonooxy)octadecanoate phosphatase activity ; GO:0033885
+GO:10	metacyc2go	MetaCyc:RXN-9367 > GO:10-hydroxygeraniol oxidoreductase activity ; GO:0102967
+GO:10	metacyc2go	MetaCyc:RXN-9369 > GO:10-hydroxygeranial oxidoreductase activity ; GO:0102968
+GO:10	metacyc2go	MetaCyc:RXN-9370 > GO:10-oxogeraniol oxidoreductase activity ; GO:0102969
+GO:10	rhea2go	RHEA:16537 > GO:10-hydroxy-9-(phosphonooxy)octadecanoate phosphatase activity ; GO:0033885
+GO:10	rhea2go	RHEA:18541 > GO:10-hydroxydihydrosanguinarine 10-O-methyltransferase activity ; GO:0030779
+GO:10	rhea2go	RHEA:18837 > GO:10-hydroxytaxane O-acetyltransferase activity ; GO:0050639
+GO:10	rhea2go	RHEA:20137 > GO:10-deacetylbaccatin III 10-O-acetyltransferase activity ; GO:0050643
+GO:10	rhea2go	RHEA:32607 > GO:10-hydroxygeraniol oxidoreductase activity ; GO:0102967
+GO:10	rhea2go	RHEA:32611 > GO:10-hydroxygeranial oxidoreductase activity ; GO:0102968
+GO:10	rhea2go	RHEA:32615 > GO:10-oxogeraniol oxidoreductase activity ; GO:0102969
+GO:10	kegg_reaction2go	KEGG_REACTION:R04707 > GO:10-hydroxydihydrosanguinarine 10-O-methyltransferase activity ; GO:0030779
+GO:10	kegg_reaction2go	KEGG_REACTION:R06311 > GO:10-deacetylbaccatin III 10-O-acetyltransferase activity ; GO:0050643
+GO:10	kegg_reaction2go	KEGG_REACTION:R07252 > GO:10-hydroxytaxane O-acetyltransferase activity ; GO:0050639
+GO:10	kegg_reaction2go	KEGG_REACTION:R07582 > GO:10-hydroxy-9-(phosphonooxy)octadecanoate phosphatase activity ; GO:0033885
+GO:10	ec2go	EC:2.1.1.119 > GO:10-hydroxydihydrosanguinarine 10-O-methyltransferase activity ; GO:0030779
+GO:10	ec2go	EC:2.3.1.163 > GO:10-hydroxytaxane O-acetyltransferase activity ; GO:0050639
+GO:10	ec2go	EC:2.3.1.167 > GO:10-deacetylbaccatin III 10-O-acetyltransferase activity ; GO:0050643
+GO:10	ec2go	EC:3.1.3.76 > GO:10-hydroxy-9-(phosphonooxy)octadecanoate phosphatase activity ; GO:0033885
+GO:10	unirule2go	UniRule:UR000128455 > GO:10-formyltetrahydrofolate catabolic process ; GO:0009258
