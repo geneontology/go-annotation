@@ -1,0 +1,8 @@
+assigned_by	bioentity	bioentity_label	reference	qualifier	annotation_class	annotation_class_label	evidence_type	evidence_with	bioentity_isoform	panther_family	date	annotation_extension_class	taxon
+EcoCyc	EcoCyc:FOLC-MONOMER	FolC	PMID:1939056		GO:0006761	dihydrofolate biosynthetic process	EXP		EcoCyc:FOLC-MONOMER		20120523		NCBITaxon:83333
+BHF-UCL	UniProtKB:P00374	DHFR	PMID:2303423		GO:0046452	dihydrofolate metabolic process	IDA		UniProtKB:P00374	PANTHER:PTHR48069	20150706		NCBITaxon:9606
+BHF-UCL	UniProtKB:P00374	DHFR	PMID:23707606		GO:0046452	dihydrofolate metabolic process	IDA		UniProtKB:P00374	PANTHER:PTHR48069	20150703		NCBITaxon:9606
+RGD	RGD:2500	Dhfr	PMID:11502523		GO:0046452	dihydrofolate metabolic process	IDA		RGD:2500	PANTHER:PTHR48069	20050810		NCBITaxon:10116
+RGD	RGD:2500	Dhfr	PMID:3970530		GO:0046452	dihydrofolate metabolic process	IDA		RGD:2500	PANTHER:PTHR48069	20080908		NCBITaxon:10116
+RGD	RGD:70879	Atic	PMID:8948466		GO:0046452	dihydrofolate metabolic process	IDA		RGD:70879	PANTHER:PTHR11692	20110728		NCBITaxon:10116
+SGD	SGD:S000005762	DFR1	PMID:1427091		GO:0046452	dihydrofolate metabolic process	IMP		SGD:S000005762	PANTHER:PTHR48069	20130807		NCBITaxon:559292
