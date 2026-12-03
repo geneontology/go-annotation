@@ -1,0 +1,5 @@
+assigned_by	bioentity	bioentity_label	reference	qualifier	annotation_class	annotation_class_label	evidence_type	evidence_with	bioentity_isoform	panther_family	date	annotation_extension_class	taxon
+MTBBASE	UniProtKB:O86336	Rv0406c	PMID:18217931		GO:0030655	beta-lactam antibiotic catabolic process	IDA		UniProtKB:O86336	PANTHER:PTHR42951	20110725		NCBITaxon:83332
+MTBBASE	UniProtKB:P9WKD3	blaC	PMID:9145897		GO:0030655	beta-lactam antibiotic catabolic process	IMP		UniProtKB:P9WKD3	PANTHER:PTHR35333	20100407		NCBITaxon:83332
+UniProt	EcoCyc:EG10040-MONOMER	AmpC	PMID:6998377		GO:0030655	beta-lactam antibiotic catabolic process	IDA		EcoCyc:EG10040-MONOMER		20260706		NCBITaxon:83333
+UniProt	UniProtKB:P16444	DPEP1	PMID:12144777		GO:0072340	lactam catabolic process	TAS		UniProtKB:P16444	PANTHER:PTHR10443	20111224		NCBITaxon:9606
