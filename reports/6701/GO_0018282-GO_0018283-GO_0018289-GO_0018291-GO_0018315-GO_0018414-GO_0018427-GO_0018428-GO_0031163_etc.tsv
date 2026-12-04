@@ -1,0 +1,11 @@
+assigned_by	bioentity	bioentity_label	reference	qualifier	annotation_class	annotation_class_label	evidence_type	evidence_with	bioentity_isoform	panther_family	date	annotation_extension_class	taxon
+EcoCyc	EcoCyc:G7866-MONOMER	YtfE	PMID:24740378		GO:0018283	iron incorporation into metallo-sulfur cluster	IDA		EcoCyc:G7866-MONOMER		20160129		NCBITaxon:83333
+TAIR	AGI_LocusCode:AT1G08490	NFS2	PMID:15480755		GO:0018283	iron incorporation into metallo-sulfur cluster	IDA		AGI_LocusCode:AT1G08490		20060502		NCBITaxon:3702
+EcoCyc	EcoCyc:EG10153-MONOMER	MoeA	PMID:12006571		GO:0018315	molybdenum incorporation into molybdenum-molybdopterin complex	IDA		EcoCyc:EG10153-MONOMER		20131010		NCBITaxon:83333
+TAIR	AGI_LocusCode:AT4G10100	At4g10100	PMID:11553608		GO:0018315	molybdenum incorporation into molybdenum-molybdopterin complex	IDA		AGI_LocusCode:AT4G10100		20050707		NCBITaxon:3702
+TAIR	AGI_LocusCode:AT1G16540	ABA3	PMID:11553608		GO:0018315	molybdenum incorporation into molybdenum-molybdopterin complex	IDA		AGI_LocusCode:AT1G16540		20060607		NCBITaxon:3702
+ComplexPortal	EcoCyc:G6905-MONOMER	SufE	PMID:14644425		GO:0031163	metallo-sulfur cluster assembly	NAS		EcoCyc:G6905-MONOMER		20240827		NCBITaxon:83333
+ComplexPortal	ComplexPortal:CPX-2125	sufe-dimer_ecoli	PMID:14644425		GO:0031163	metallo-sulfur cluster assembly	NAS				20240827		NCBITaxon:83333
+EcoCyc	EcoCyc:EG10153-MONOMER	MoeA	PMID:15632135		GO:0061599	molybdopterin molybdotransferase activity	IDA		EcoCyc:EG10153-MONOMER		20140228		NCBITaxon:83333
+MGI	MGI:MGI:109602	Gphn	PMID:18411266		GO:0061599	molybdopterin molybdotransferase activity	IMP		MGI:MGI:109602	PANTHER:PTHR10192	20230616	GO:0032324|GO:0005829	NCBITaxon:10090
+MGI	RGD:69194	Gphn	PMID:23163752		GO:0061599	molybdopterin molybdotransferase activity	IDA		RGD:69194	PANTHER:PTHR10192	20140212		NCBITaxon:10116

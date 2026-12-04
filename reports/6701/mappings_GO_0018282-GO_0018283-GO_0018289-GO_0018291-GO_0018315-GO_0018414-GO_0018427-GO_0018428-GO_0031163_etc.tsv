@@ -1,0 +1,9 @@
+term	file	line
+GO:0018283	interpro2go	InterPro:IPR017789 Frataxin > GO:iron incorporation into metallo-sulfur cluster ; GO:0018283
+GO:0061599	reactome2go	Reactome:R-HSA-947531 > GO:molybdopterin molybdotransferase activity ; GO:0061599
+GO:0061599	rhea2go	RHEA:35047 > GO:molybdopterin molybdotransferase activity ; GO:0061599
+GO:0061599	rhea2go	RHEA:78687 > GO:molybdopterin molybdotransferase activity ; GO:0061599
+GO:0061599	rhea2go	RHEA:79031 > GO:molybdopterin molybdotransferase activity ; GO:0061599
+GO:0061599	rhea2go	RHEA:79035 > GO:molybdopterin molybdotransferase activity ; GO:0061599
+GO:0061599	ec2go	EC:2.10.1.1 > GO:molybdopterin molybdotransferase activity ; GO:0061599
+GO:0061599	unirule2go	UniRule:UR001079767 > GO:molybdopterin molybdotransferase activity ; GO:0061599
