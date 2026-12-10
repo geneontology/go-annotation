@@ -1,0 +1,2 @@
+assigned_by	bioentity	bioentity_label	reference	qualifier	annotation_class	annotation_class_label	evidence_type	evidence_with	bioentity_isoform	panther_family	date	annotation_extension_class	taxon
+MGI	MGI:MGI:1927655	Ggcx	PMID:17327402		GO:0008488	gamma-glutamyl carboxylase activity	IMP	MGI:MGI:3708899	MGI:MGI:1927655	PANTHER:PTHR12639	20240905	GO:0017187|GO:0051604|GO:0005788	NCBITaxon:10090

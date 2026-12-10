@@ -1,0 +1,10 @@
+term	file	line
+GO:0017187	reactome2go	Reactome:R-HSA-159854 > GO:peptidyl-glutamic acid carboxylation ; GO:0017187
+GO:0017187	interpro2go	InterPro:IPR007782 Vitamin K-dependent gamma-carboxylase > GO:peptidyl-glutamic acid carboxylation ; GO:0017187
+GO:0017187	resid2go	RESID:AA0032 > GO:peptidyl-glutamic acid carboxylation ; GO:0017187
+GO:0018002	resid2go	RESID:AA0044 > GO:N-terminal peptidyl-glutamic acid acetylation ; GO:0018002
+GO:0018094	resid2go	RESID:AA0201 > GO:protein polyglycylation ; GO:0018094
+GO:0018095	interpro2go	InterPro:IPR039231 Tubulin polyglutamylase complex subunit 2 > GO:protein polyglutamylation ; GO:0018095
+GO:0018095	interpro2go	InterPro:IPR039235 Tubulin polyglutamylase complex subunit 1 > GO:protein polyglutamylation ; GO:0018095
+GO:0018095	resid2go	RESID:AA0202 > GO:protein polyglutamylation ; GO:0018095
+GO:0035608	interpro2go	InterPro:IPR034286 Cytosolic carboxypeptidase-like protein 5 catalytic domain > GO:protein deglutamylation ; GO:0035608
