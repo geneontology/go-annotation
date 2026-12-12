@@ -1,0 +1,41 @@
+assigned_by	bioentity	bioentity_label	reference	qualifier	annotation_class	annotation_class_label	evidence_type	evidence_with	bioentity_isoform	panther_family	date	annotation_extension_class	taxon
+ComplexPortal	SGD:S000005940	VTC3	PMID:17079729		GO:0061736	engulfment of target by autophagosome	NAS		SGD:S000005940	PANTHER:PTHR46140	20240827		NCBITaxon:559292
+ComplexPortal	SGD:S000217910	CPX-784	PMID:17079729		GO:0061736	engulfment of target by autophagosome	NAS				20240827		NCBITaxon:559292
+ComplexPortal	SGD:S000348576	CPX-8568	PMID:17079729		GO:0061736	engulfment of target by autophagosome	NAS				20240827		NCBITaxon:559292
+ComplexPortal	SGD:S000003549	VTC4	PMID:17079729		GO:0061736	engulfment of target by autophagosome	NAS		SGD:S000003549	PANTHER:PTHR46140	20240827		NCBITaxon:559292
+ComplexPortal	SGD:S000001890	VTC2	PMID:17079729		GO:0061736	engulfment of target by autophagosome	NAS		SGD:S000001890	PANTHER:PTHR46140	20240827		NCBITaxon:559292
+ComplexPortal	SGD:S000000874	VTC1	PMID:17079729		GO:0061736	engulfment of target by autophagosome	NAS		SGD:S000000874		20240827		NCBITaxon:559292
+ParkinsonsUK-UCL	UniProtKB:Q9HCE7	SMURF1	PMID:22020285		GO:0061736	engulfment of target by autophagosome	IMP		UniProtKB:Q9HCE7	PANTHER:PTHR11254	20220810	GO:0061734	NCBITaxon:9606
+PomBase	PomBase:SPBC30D10.09c	hva22	PMID:37939137		GO:0061736	engulfment of target by autophagosome	IMP		PomBase:SPBC30D10.09c	PANTHER:PTHR12300	20250304	GO:0006995	NCBITaxon:4896
+MGI	MGI:MGI:1277186	Atg5	PMID:23918802		GO:0061739	protein lipidation involved in autophagosome assembly	IMP		MGI:MGI:1277186	PANTHER:PTHR13040	20151026		NCBITaxon:10090
+MGI	MGI:MGI:1924290	Atg16l1	PMID:24954904		GO:0061739	protein lipidation involved in autophagosome assembly	IDA		MGI:MGI:1924290	PANTHER:PTHR19878	20170524		NCBITaxon:10090
+MGI	MGI:MGI:1923831	Wipi2	PMID:24954904		GO:0061739	protein lipidation involved in autophagosome assembly	IDA		MGI:MGI:1923831	PANTHER:PTHR11227	20170524		NCBITaxon:10090
+SGD	SGD:S000000421	ATG12	PMID:24485455		GO:0061739	protein lipidation involved in autophagosome assembly	IMP		SGD:S000000421	PANTHER:PTHR13385	20180209		NCBITaxon:559292
+UniProt	UniProtKB:A1A4Y4	IRGM	PMID:28389568		GO:0061739	protein lipidation involved in autophagosome assembly	IMP		UniProtKB:A1A4Y4	PANTHER:PTHR32341	20170427		NCBITaxon:9606
+UniProt	UniProtKB:O95352	ATG7	PMID:37943659		GO:0061739	protein lipidation involved in autophagosome assembly	IDA		UniProtKB:O95352	PANTHER:PTHR10953	20231212	GO:0033554	NCBITaxon:9606
+ARUK-UCL	UniProtKB:P10909	CLU	PMID:9228033		GO:0061740	protein targeting to lysosome involved in chaperone-mediated autophagy	IDA		UniProtKB:P10909	PANTHER:PTHR10970	20210415	UniProtKB:P05067-PRO_0000000093	NCBITaxon:9606
+MGI	RGD:2990	Lamp2	PMID:18644871		GO:0061740	protein targeting to lysosome involved in chaperone-mediated autophagy	IGI	UniProtKB:P63018	RGD:2990	PANTHER:PTHR11506	20151117		NCBITaxon:10116
+MGI	RGD:2990	Lamp2	PMID:18644871		GO:0061740	protein targeting to lysosome involved in chaperone-mediated autophagy	IMP		RGD:2990	PANTHER:PTHR11506	20151117		NCBITaxon:10116
+ParkinsonsUK-UCL	UniProtKB:P11142	HSPA8	PMID:26212789		GO:0061740	protein targeting to lysosome involved in chaperone-mediated autophagy	IMP		UniProtKB:P11142	PANTHER:PTHR19375	20160810	UniProtKB:Q96PG8	NCBITaxon:9606
+ParkinsonsUK-UCL	UniProtKB:P11142	HSPA8	PMID:2799391		GO:0061740	protein targeting to lysosome involved in chaperone-mediated autophagy	TAS		UniProtKB:P11142	PANTHER:PTHR19375	20151026		NCBITaxon:9606
+UniProt	UniProtKB:P11142	HSPA8	PMID:11559757		GO:0061740	protein targeting to lysosome involved in chaperone-mediated autophagy	IDA		UniProtKB:P11142	PANTHER:PTHR19375	20230119		NCBITaxon:9606
+UniProt	MGI:MGI:96748	Lamp2	PMID:27628032		GO:0061740	protein targeting to lysosome involved in chaperone-mediated autophagy	IMP		MGI:MGI:96748	PANTHER:PTHR11506	20161214		NCBITaxon:10090
+UniProt	UniProtKB:P13473	LAMP2	PMID:27628032		GO:0061740	protein targeting to lysosome involved in chaperone-mediated autophagy	IMP		UniProtKB:P13473	PANTHER:PTHR11506	20161214		NCBITaxon:9606
+UniProt	UniProtKB:P11142	HSPA8	PMID:36586411		GO:0061740	protein targeting to lysosome involved in chaperone-mediated autophagy	IDA		UniProtKB:P11142	PANTHER:PTHR19375	20230119		NCBITaxon:9606
+ParkinsonsUK-UCL	UniProtKB:Q9HCE7	SMURF1	PMID:22020285		GO:0071211	protein targeting to vacuole involved in autophagy	IMP		UniProtKB:Q9HCE7	PANTHER:PTHR11254	20150313	UniProtKB:P03316	NCBITaxon:9606
+SGD	SGD:S000005443	ATG34	PMID:20639194		GO:0071211	protein targeting to vacuole involved in autophagy	IGI	SGD:S000005442	SGD:S000005443		20191106	SGD:S000003124	NCBITaxon:559292
+SGD	SGD:S000000174	ATG8	PMID:22885598		GO:0071211	protein targeting to vacuole involved in autophagy	IMP		SGD:S000000174	PANTHER:PTHR10969	20140206		NCBITaxon:559292
+SGD	SGD:S000006389	ATG13	PMID:27768871		GO:0071211	protein targeting to vacuole involved in autophagy	IMP		SGD:S000006389	PANTHER:PTHR13430	20180209	GO:0032258|SGD:S000003148	NCBITaxon:559292
+SGD	SGD:S000001917	ATG18	PMID:40956874		GO:0071211	protein targeting to vacuole involved in autophagy	IMP		SGD:S000001917	PANTHER:PTHR11227	20250918		NCBITaxon:559292
+TAIR	AGI_LocusCode:AT2G45980	ATI1	PMID:25281689		GO:0071211	protein targeting to vacuole involved in autophagy	IPI	AGI_LocusCode:AT4G16520	AGI_LocusCode:AT2G45980		20141117		NCBITaxon:3702
+TAIR	AGI_LocusCode:AT4G24690	NBR1	PMID:32759269		GO:0071211	protein targeting to vacuole involved in autophagy	IMP		AGI_LocusCode:AT4G24690		20200825		NCBITaxon:3702
+TAIR	AGI_LocusCode:AT2G45980	ATI1	PMID:33487099		GO:0071211	protein targeting to vacuole involved in autophagy	IPI	AGI_LocusCode:AT5G52240	AGI_LocusCode:AT2G45980		20250923		NCBITaxon:3702
+TAIR	AGI_LocusCode:AT4G00355	ATI2	PMID:33487099		GO:0071211	protein targeting to vacuole involved in autophagy	IPI	AGI_LocusCode:AT5G52240	AGI_LocusCode:AT4G00355		20250923		NCBITaxon:3702
+UniProt	UniProtKB:Q13501	SQSTM1	PMID:27498865		GO:0071211	protein targeting to vacuole involved in autophagy	IDA		UniProtKB:Q13501	PANTHER:PTHR15090	20230106		NCBITaxon:9606
+UniProt	UniProtKB:A1A4Y4	IRGM	PMID:29420192		GO:0071211	protein targeting to vacuole involved in autophagy	IDA		UniProtKB:A1A4Y4	PANTHER:PTHR32341	20230117	UniProtKB:P56962	NCBITaxon:9606
+UniProt	UniProtKB:Q13501	SQSTM1	PMID:30612879		GO:0071211	protein targeting to vacuole involved in autophagy	IDA		UniProtKB:Q13501	PANTHER:PTHR15090	20230118	GO:0016236|GO:0030163	NCBITaxon:9606
+UniProt	UniProtKB:Q13501	SQSTM1	PMID:32715615		GO:0071211	protein targeting to vacuole involved in autophagy	IDA		UniProtKB:Q13501	PANTHER:PTHR15090	20230118	GO:0016236|GO:0030163	NCBITaxon:9606
+UniProt	UniProtKB:Q13501	SQSTM1	PMID:34893540		GO:0071211	protein targeting to vacuole involved in autophagy	IDA		UniProtKB:Q13501	PANTHER:PTHR15090	20240405		NCBITaxon:9606
+UniProt	UniProtKB:Q13501	SQSTM1	PMID:36221902		GO:0071211	protein targeting to vacuole involved in autophagy	IDA		UniProtKB:Q13501	PANTHER:PTHR15090	20230119		NCBITaxon:9606
+UniProt	UniProtKB:Q13501	SQSTM1	PMID:36221902		GO:0071211	protein targeting to vacuole involved in autophagy	IDA		UniProtKB:Q13501	PANTHER:PTHR15090	20230119	GO:0016236|GO:0030163	NCBITaxon:9606
+UniProt	UniProtKB:Q13501	SQSTM1	PMID:37802024		GO:0071211	protein targeting to vacuole involved in autophagy	IDA		UniProtKB:Q13501	PANTHER:PTHR15090	20231110		NCBITaxon:9606
