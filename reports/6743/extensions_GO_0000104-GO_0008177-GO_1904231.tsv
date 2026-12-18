@@ -1,0 +1,2 @@
+assigned_by	bioentity	bioentity_label	reference	qualifier	annotation_class	annotation_class_label	evidence_type	evidence_with	bioentity_isoform	panther_family	date	annotation_extension_class	taxon
+MGI	MGI:MGI:1927665	Sirt3	PMID:21858060		GO:0033558	protein lysine deacetylase activity	IDA		MGI:MGI:1927665	PANTHER:PTHR11085	20221019	GO:0008177	NCBITaxon:10090

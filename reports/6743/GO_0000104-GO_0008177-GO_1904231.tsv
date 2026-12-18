@@ -1,0 +1,60 @@
+assigned_by	bioentity	bioentity_label	reference	qualifier	annotation_class	annotation_class_label	evidence_type	evidence_with	bioentity_isoform	panther_family	date	annotation_extension_class	taxon
+CGD	CGD:CAL0000198657	SDH2	PMID:12782322		GO:0000104	succinate dehydrogenase activity	NAS		CGD:CAL0000198657	PANTHER:PTHR11921	20140625		NCBITaxon:237561
+CGD	CGD:CAL0000185815	C2_01690W_A	PMID:15218092		GO:0000104	succinate dehydrogenase activity	NAS		CGD:CAL0000185815	PANTHER:PTHR10978	20140625		NCBITaxon:237561
+CGD	CGD:CAL0000198657	SDH2	PMID:15387822		GO:0000104	succinate dehydrogenase activity	NAS		CGD:CAL0000198657	PANTHER:PTHR11921	20140625		NCBITaxon:237561
+EcoliWiki	EcoCyc:SDH-FLAVO	SdhA	PMID:6383359		GO:0000104	succinate dehydrogenase activity	IMP		EcoCyc:SDH-FLAVO		20110816		NCBITaxon:83333
+TAIR	AGI_LocusCode:AT5G09600	SDH3-1	PMID:12374303		GO:0000104	succinate dehydrogenase activity	TAS		AGI_LocusCode:AT5G09600		20030813		NCBITaxon:3702
+TAIR	AGI_LocusCode:AT5G66760	SDH1-1	PMID:12374303	contributes_to	GO:0000104	succinate dehydrogenase activity	TAS		AGI_LocusCode:AT5G66760		20260511		NCBITaxon:3702
+TAIR	AGI_LocusCode:AT2G18450	SDH1-2	PMID:12374303	contributes_to	GO:0000104	succinate dehydrogenase activity	TAS		AGI_LocusCode:AT2G18450		20260511		NCBITaxon:3702
+TAIR	AGI_LocusCode:AT4G32210	SDH3-2	PMID:12374303	contributes_to	GO:0000104	succinate dehydrogenase activity	TAS		AGI_LocusCode:AT4G32210		20260511		NCBITaxon:3702
+UniProt	UniProtKB:P31039	SDHA	PMID:2902878	contributes_to	GO:0000104	succinate dehydrogenase activity	IDA		UniProtKB:P31039	PANTHER:PTHR11632	20240429		NCBITaxon:9913
+UniProt	UniProtKB:Q3T189	SDHB	PMID:2902878	contributes_to	GO:0000104	succinate dehydrogenase activity	IDA		UniProtKB:Q3T189	PANTHER:PTHR11921	20240429		NCBITaxon:9913
+ComplexPortal	ComplexPortal:CPX-1931	sdh_ecoli	PMID:12560550		GO:0008177	succinate dehydrogenase (quinone) activity	NAS				20250715		NCBITaxon:83333
+ComplexPortal	ComplexPortal:CPX-562	succinate_dh_mouse	PMID:30030361		GO:0008177	succinate dehydrogenase (quinone) activity	NAS				20250715		NCBITaxon:10090
+ComplexPortal	ComplexPortal:CPX-561	succinate_dh_human	PMID:30030361		GO:0008177	succinate dehydrogenase (quinone) activity	NAS				20260108		NCBITaxon:9606
+ComplexPortal	ComplexPortal:CPX-564	succinate_dh_rat	PMID:30030361		GO:0008177	succinate dehydrogenase (quinone) activity	NAS				20250715		NCBITaxon:10116
+ComplexPortal	ComplexPortal:CPX-8627	succinate_dh_drome-1	PMID:37823874		GO:0008177	succinate dehydrogenase (quinone) activity	NAS				20260108		NCBITaxon:7227
+ComplexPortal	ComplexPortal:CPX-8622	succinate_dh_drome	PMID:37823874		GO:0008177	succinate dehydrogenase (quinone) activity	NAS				20260108		NCBITaxon:7227
+ComplexPortal	SGD:S000218027	CPX-565	PMID:9929002		GO:0008177	succinate dehydrogenase (quinone) activity	IDA				20250715		NCBITaxon:559292
+EcoliWiki	EcoCyc:SDH-MEMB1	SdhC	PMID:9822661		GO:0008177	succinate dehydrogenase (quinone) activity	IMP		EcoCyc:SDH-MEMB1		20100409		NCBITaxon:83333
+FlyBase	FB:FBgn0261439	SdhA	PMID:120193	contributes_to	GO:0008177	succinate dehydrogenase (quinone) activity	IDA		FB:FBgn0261439	PANTHER:PTHR11632	20260710		NCBITaxon:7227
+MGI	MGI:MGI:1913302	Sdhc	PMID:15572694	contributes_to	GO:0008177	succinate dehydrogenase (quinone) activity	IMP	MGI:MGI:3526521	MGI:MGI:1913302	PANTHER:PTHR10978	20221019		NCBITaxon:10090
+MGI	MGI:MGI:1914195	Sdha	PMID:15572694	contributes_to	GO:0008177	succinate dehydrogenase (quinone) activity	IMP	MGI:MGI:3526521	MGI:MGI:1914195	PANTHER:PTHR11632	20221019		NCBITaxon:10090
+MGI	MGI:MGI:1914175	Sdhd	PMID:15572694	contributes_to	GO:0008177	succinate dehydrogenase (quinone) activity	IMP	MGI:MGI:3526521	MGI:MGI:1914175	PANTHER:PTHR13337	20221019		NCBITaxon:10090
+MGI	MGI:MGI:1914175	Sdhd	PMID:15572694	contributes_to	GO:0008177	succinate dehydrogenase (quinone) activity	IMP	MGI:MGI:3526521	MGI:MGI:1914175	PANTHER:PTHR13337	20260517	GO:0005739	NCBITaxon:10090
+MGI	MGI:MGI:1914930	Sdhb	PMID:15572694	contributes_to	GO:0008177	succinate dehydrogenase (quinone) activity	IMP	MGI:MGI:3526521	MGI:MGI:1914930	PANTHER:PTHR11921	20221019		NCBITaxon:10090
+MGI	MGI:MGI:1913302	Sdhc	PMID:31469588	contributes_to	GO:0008177	succinate dehydrogenase (quinone) activity	IMP	MGI:MGI:5805498	MGI:MGI:1913302	PANTHER:PTHR10978	20221019	GO:0006099	NCBITaxon:10090
+MGI	MGI:MGI:1914195	Sdha	PMID:31469588	contributes_to	GO:0008177	succinate dehydrogenase (quinone) activity	IMP	MGI:MGI:5805498	MGI:MGI:1914195	PANTHER:PTHR11632	20221019	GO:0006099	NCBITaxon:10090
+MGI	MGI:MGI:1914175	Sdhd	PMID:31469588	contributes_to	GO:0008177	succinate dehydrogenase (quinone) activity	IMP	MGI:MGI:5805498	MGI:MGI:1914175	PANTHER:PTHR13337	20221019	GO:0006099	NCBITaxon:10090
+MGI	MGI:MGI:1914930	Sdhb	PMID:31469588	contributes_to	GO:0008177	succinate dehydrogenase (quinone) activity	IMP	MGI:MGI:5805498	MGI:MGI:1914930	PANTHER:PTHR11921	20221019	GO:0006099	NCBITaxon:10090
+SGD	SGD:S000003964	SDH2	PMID:13445213		GO:0008177	succinate dehydrogenase (quinone) activity	IDA		SGD:S000003964	PANTHER:PTHR11921	20130807		NCBITaxon:559292
+SGD	SGD:S000001631	SDH1	PMID:13445213		GO:0008177	succinate dehydrogenase (quinone) activity	IDA		SGD:S000001631	PANTHER:PTHR11632	20130807		NCBITaxon:559292
+SGD	SGD:S000003964	SDH2	PMID:16232921		GO:0008177	succinate dehydrogenase (quinone) activity	IGI	SGD:S000001631	SGD:S000003964	PANTHER:PTHR11921	20130807		NCBITaxon:559292
+SGD	SGD:S000003964	SDH2	PMID:16232921		GO:0008177	succinate dehydrogenase (quinone) activity	IMP		SGD:S000003964	PANTHER:PTHR11921	20130807		NCBITaxon:559292
+SGD	SGD:S000003581	SDH9	PMID:16232921		GO:0008177	succinate dehydrogenase (quinone) activity	IGI	SGD:S000001631	SGD:S000003581	PANTHER:PTHR11632	20130807		NCBITaxon:559292
+SGD	SGD:S000003581	SDH9	PMID:16232921		GO:0008177	succinate dehydrogenase (quinone) activity	IMP		SGD:S000003581	PANTHER:PTHR11632	20130807		NCBITaxon:559292
+SGD	SGD:S000001631	SDH1	PMID:16232921		GO:0008177	succinate dehydrogenase (quinone) activity	IGI	SGD:S000003581	SGD:S000001631	PANTHER:PTHR11632	20130807		NCBITaxon:559292
+SGD	SGD:S000001631	SDH1	PMID:16232921		GO:0008177	succinate dehydrogenase (quinone) activity	IGI	SGD:S000003964	SGD:S000001631	PANTHER:PTHR11632	20130807		NCBITaxon:559292
+SGD	SGD:S000001631	SDH1	PMID:16232921		GO:0008177	succinate dehydrogenase (quinone) activity	IMP		SGD:S000001631	PANTHER:PTHR11632	20130807		NCBITaxon:559292
+SGD	SGD:S000002585	SDH4	PMID:18028869	contributes_to	GO:0008177	succinate dehydrogenase (quinone) activity	IGI	SGD:S000001624	SGD:S000002585	PANTHER:PTHR13337	20130807		NCBITaxon:559292
+SGD	SGD:S000001624	SDH3	PMID:18028869	contributes_to	GO:0008177	succinate dehydrogenase (quinone) activity	IGI	SGD:S000002585	SGD:S000001624	PANTHER:PTHR10978	20130807		NCBITaxon:559292
+SGD	SGD:S000001631	SDH1	PMID:197391		GO:0008177	succinate dehydrogenase (quinone) activity	IMP		SGD:S000001631	PANTHER:PTHR11632	20130807		NCBITaxon:559292
+SGD	SGD:S000004154	SHH4	PMID:25328978	contributes_to	GO:0008177	succinate dehydrogenase (quinone) activity	IGI	SGD:S000002585	SGD:S000004154	PANTHER:PTHR13337	20141029		NCBITaxon:559292
+SGD	SGD:S000003581	SDH9	PMID:9730279		GO:0008177	succinate dehydrogenase (quinone) activity	IGI	SGD:S000001631	SGD:S000003581	PANTHER:PTHR11632	20130807		NCBITaxon:559292
+SGD	SGD:S000001631	SDH1	PMID:9730279		GO:0008177	succinate dehydrogenase (quinone) activity	IMP		SGD:S000001631	PANTHER:PTHR11632	20130807		NCBITaxon:559292
+TAIR	AGI_LocusCode:AT5G51040	SDHAF2	PMID:23036115	contributes_to	GO:0008177	succinate dehydrogenase (quinone) activity	IDA		AGI_LocusCode:AT5G51040		20260511		NCBITaxon:3702
+UniProt	EcoCyc:FUM-FE-S	FrdB	PMID:11850430		GO:0008177	succinate dehydrogenase (quinone) activity	EXP		EcoCyc:FUM-FE-S		20240916		NCBITaxon:83333
+UniProt	EcoCyc:FUM-FLAVO	FrdA	PMID:11850430		GO:0008177	succinate dehydrogenase (quinone) activity	EXP		EcoCyc:FUM-FLAVO		20240916		NCBITaxon:83333
+UniProt	UniProtKB:P31040	SDHA	PMID:24781757	contributes_to	GO:0008177	succinate dehydrogenase (quinone) activity	IMP		UniProtKB:P31040	PANTHER:PTHR11632	20260420		NCBITaxon:9606
+UniProt	UniProtKB:P21912	SDHB	PMID:26925370		GO:0008177	succinate dehydrogenase (quinone) activity	IMP		UniProtKB:P21912	PANTHER:PTHR11921	20230911		NCBITaxon:9606
+UniProt	UniProtKB:P21912	SDHB	PMID:27604842		GO:0008177	succinate dehydrogenase (quinone) activity	IMP		UniProtKB:P21912	PANTHER:PTHR11921	20230911		NCBITaxon:9606
+UniProt	UniProtKB:P31040	SDHA	PMID:7550341	contributes_to	GO:0008177	succinate dehydrogenase (quinone) activity	IMP		UniProtKB:P31040	PANTHER:PTHR11632	20240429		NCBITaxon:9606
+WB	WB:WBGene00003225	mev-1	PMID:15767563	contributes_to	GO:0008177	succinate dehydrogenase (quinone) activity	IDA		WB:WBGene00003225	PANTHER:PTHR10978	20230825		NCBITaxon:6239
+WB	WB:WBGene00006433	sdhb-1	PMID:15767563	contributes_to	GO:0008177	succinate dehydrogenase (quinone) activity	IDA		WB:WBGene00006433	PANTHER:PTHR11921	20230825		NCBITaxon:6239
+WB	WB:WBGene00009353	sdhd-1	PMID:15767563	contributes_to	GO:0008177	succinate dehydrogenase (quinone) activity	IDA		WB:WBGene00009353	PANTHER:PTHR13337	20230825		NCBITaxon:6239
+WB	WB:WBGene00015391	sdha-1	PMID:15767563	contributes_to	GO:0008177	succinate dehydrogenase (quinone) activity	IDA		WB:WBGene00015391	PANTHER:PTHR11632	20230825		NCBITaxon:6239
+dictyBase	dictyBase:DDB_G0275115	sdhC	PMID:35563430	contributes_to	GO:0008177	succinate dehydrogenase (quinone) activity	IMP		dictyBase:DDB_G0275115	PANTHER:PTHR10978	20220622		NCBITaxon:44689
+dictyBase	dictyBase:DDB_G0280535	sdhA	PMID:35563430		GO:0008177	succinate dehydrogenase (quinone) activity	IMP		dictyBase:DDB_G0280535	PANTHER:PTHR11632	20220622		NCBITaxon:44689
+UniProt	MGI:MGI:1915252	Sdhaf4	PMID:24954416		GO:1904231	positive regulation of succinate dehydrogenase activity	IMP		MGI:MGI:1915252	PANTHER:PTHR28524	20210211		NCBITaxon:10090
+UniProt	SGD:S000000473	SDH8	PMID:24954416		GO:1904231	positive regulation of succinate dehydrogenase activity	IMP		SGD:S000000473	PANTHER:PTHR28524	20210211		NCBITaxon:559292
+UniProt	FB:FBgn0031971	Sirup	PMID:24954416		GO:1904231	positive regulation of succinate dehydrogenase activity	IMP		FB:FBgn0031971	PANTHER:PTHR28524	20210211		NCBITaxon:7227
