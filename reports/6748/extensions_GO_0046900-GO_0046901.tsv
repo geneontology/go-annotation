@@ -1,0 +1,3 @@
+assigned_by	bioentity	bioentity_label	reference	qualifier	annotation_class	annotation_class_label	evidence_type	evidence_with	bioentity_isoform	panther_family	date	annotation_extension_class	taxon
+MGI	MGI:MGI:95576	Fpgs	PMID:24532667		GO:0004326	tetrahydrofolylpolyglutamate synthase activity	IMP		MGI:MGI:95576	PANTHER:PTHR11136	20241114	GO:0046901	NCBITaxon:10090
+MGI	MGI:MGI:95576	Fpgs	PMID:9054377		GO:0004326	tetrahydrofolylpolyglutamate synthase activity	IDA		MGI:MGI:95576	PANTHER:PTHR11136	20241127	GO:0046901	NCBITaxon:10090

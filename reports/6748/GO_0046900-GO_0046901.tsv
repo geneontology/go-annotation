@@ -1,0 +1,11 @@
+assigned_by	bioentity	bioentity_label	reference	qualifier	annotation_class	annotation_class_label	evidence_type	evidence_with	bioentity_isoform	panther_family	date	annotation_extension_class	taxon
+TAIR	AGI_LocusCode:AT1G78680	GGH2	PMID:15961386		GO:0046900	tetrahydrofolylpolyglutamate metabolic process	IDA		AGI_LocusCode:AT1G78680		20051024		NCBITaxon:3702
+TAIR	AGI_LocusCode:AT1G78660	GGH1	PMID:15961386		GO:0046900	tetrahydrofolylpolyglutamate metabolic process	IDA		AGI_LocusCode:AT1G78660		20051024		NCBITaxon:3702
+BHF-UCL	UniProtKB:Q05932	FPGS	PMID:25164808		GO:0046901	tetrahydrofolylpolyglutamate biosynthetic process	IDA		UniProtKB:Q05932-1	PANTHER:PTHR11136	20150721		NCBITaxon:9606
+BHF-UCL	UniProtKB:Q05932	FPGS	PMID:25164808		GO:0046901	tetrahydrofolylpolyglutamate biosynthetic process	IDA		UniProtKB:Q05932-2	PANTHER:PTHR11136	20150721		NCBITaxon:9606
+BHF-UCL	UniProtKB:Q05932	FPGS	PMID:3619447		GO:0046901	tetrahydrofolylpolyglutamate biosynthetic process	IDA		UniProtKB:Q05932	PANTHER:PTHR11136	20150717		NCBITaxon:9606
+EcoCyc	EcoCyc:FOLC-MONOMER	FolC	PMID:1939056		GO:0046901	tetrahydrofolylpolyglutamate biosynthetic process	EXP		EcoCyc:FOLC-MONOMER		20120523		NCBITaxon:83333
+FlyBase	UniProtKB:Q05932	FPGS	PMID:8408020		GO:0046901	tetrahydrofolylpolyglutamate biosynthetic process	IDA		UniProtKB:Q05932	PANTHER:PTHR11136	20240804		NCBITaxon:9606
+MGI	MGI:MGI:95576	Fpgs	PMID:24532667		GO:0046901	tetrahydrofolylpolyglutamate biosynthetic process	IMP		MGI:MGI:95576	PANTHER:PTHR11136	20241120		NCBITaxon:10090
+MGI	MGI:MGI:95576	Fpgs	PMID:9054377		GO:0046901	tetrahydrofolylpolyglutamate biosynthetic process	IDA		MGI:MGI:95576	PANTHER:PTHR11136	20241127		NCBITaxon:10090
+TAIR	AGI_LocusCode:AT5G05980	FPGS1	PMID:21233333		GO:0046901	tetrahydrofolylpolyglutamate biosynthetic process	IMP		AGI_LocusCode:AT5G05980		20110513		NCBITaxon:3702
