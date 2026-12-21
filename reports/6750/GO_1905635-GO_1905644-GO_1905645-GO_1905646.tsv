@@ -1,0 +1,2 @@
+assigned_by	bioentity	bioentity_label	reference	qualifier	annotation_class	annotation_class_label	evidence_type	evidence_with	bioentity_isoform	panther_family	date	annotation_extension_class	taxon
+CAFA	FB:FBgn0003607	Su(var)205	PMID:20889714		GO:1905646	positive regulation of FACT complex assembly	IDA		FB:FBgn0003607	PANTHER:PTHR22812	20161107		NCBITaxon:7227
